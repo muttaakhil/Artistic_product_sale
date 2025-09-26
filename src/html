@@ -1,0 +1,65 @@
+<!--<!DOCTYPE html> (No closing tag will be for Doctype!!)-->
+<!--<head>it's used mostly about all the meta information about our document and where any fonts that we include, any style sheets, any javascripts and many things we can put.it's more about metadata and information of the document </head>
+ <title>the title will be displayed in the browser's tab. The title will also come up in search results. It's not the content that sgows up in the actual document itself.</title>
+
+<body>All our content , everything you see on the page , all the headings, the text, the images, the links, the forms and all of the actual contents goes into body </body>
+
+<p>This is paragraph tag</p>
+<h1>This is main header tag</h1>
+<h2>This is sub header tag</h2>
+<h3>This is sub sub header tag</h3>
+<h4>This is smaller header tag</h4>
+<h5>This is very smaller header tag</h5>
+<h6>This is last level header tag</h6>
+<p>The header tags not used to make font size but used for structure</p>
+<p>" This is a comment--><!--"Browsers will ignore any code wrapped in comment tags.Use comments to write notes in your code or to temporarily disable elements</p>
+<strong>Use the strong element for text that has special significance. Browsers will display it as bold, but you can change this via CSS</strong>
+<b>we use "b" element to bring attention to text. Use it for text that is traditionally bolded, only when there is not a more suitable element. </b>
+<em>use this element for text that has a stressed emphasis relative to the surrounding text. Most browser's will render it in italics, but you can change this via CSS</em>
+<i>Use this for text that is set off from the normal text for some reason(latin terms, technical words,e.t.c) 
+Use it for traditionally italicized text, only when there is not a more suitable element.    
+</i>
+<sup>use superscript "sup" tag to designate text as superscript(raised baseline with smaller text)</sup>
+<sub>use subscript "sub" tag to designate text as subscript(lowered baseline with smaller text)</sub>
+<ul>"Unordered List" create unordered list using "ul" tag, then use "list" <li> tags to populate the list items.</ul>
+    <ol>"Ordered List" create ordered list using<ol> tag, then use "list" <li> tags to populate the list items.</ol>
+    <p>we can use "br" tag to insert a single line break, it is an empty tag and does not require a closing tag</p>
+    <p>Nesting list: Multiple Lists within list </p>
+
+<p> <links> 1. Link Text: What does the link say!?
+2. Destination: Where does the link take you to!?</links>
+Use the anchor element to create hyperlinks to the webpages and documents.</p>
+attribute="value"
+(relative links):we can also link directly to other HTML documents by referencing them using a relative path. EX: <a href="about.html">About Us</a>
+(Links To Elements):we can create links to elements on the same page if the "element" has an "id" assigned to it.-->
+
+<!--(Linking To Gmail and Phone Nnumbers): when you want to add mail link use"mailto:" 
+when you want to add Phone number to your link use"tel:"-->
+
+<!--(Images): Create image elements using "<img>" tag. Note that it does not have a closing tag!!.
+The "src" attribute specifies the location of the image to be displayed.EX: <img src="dog.png" alt="cute puppy"> 
+"alt" tag is used in users page when image 'src' is broken or not opening. You can leave "alt='' " empty whwn its bunch of graphucs and  visuals or unimportant stuff jst to users its not imp to be bothered-->
+
+<!--(Tables): 
+<table>:This is table opening tag/Parent element. 
+<tr>: Table Row.
+<td>: Table Data.
+<tc>: Table Coloumn.
+<th>: Used to create table headers.
+<thead>: 
+<tbody>:
+<tfoot>:
+<caption>: it workes only in nested tables.        
+<colspan> used to give space between coloumns. EX: <td colspan="3">
+</td>
+<rowspan>: used to give space between rows. EX: <td rowspan="3"></td>-->
+
+<!--<forms>: HTML form on a web page allows a user to enter data that is sent to a server for processing. Forms can resemble paper or database forms because web users fill out the forms using checkboxes, radio buttons, or text fields.
+<Text inputs>: The <input> element with type="text" creates a single-line text input field where users can enter text data.It has no closing tag.
+<placeholder> attribute provides a hint or example of the type of input expected in the text field.        
+EX: <input type ="text" place holder="username"/>-->    
+
+<!--<forms>: HTML form on a web page allows a user to enter data that is sent to a server for processing. Forms can resemble paper or database forms because web users fill out the forms using checkboxes, radio buttons, or text fields. -->
+<!--<text inputs>:The input element is extremely versatile. set type = "text" to create a standard text input.Like <a>, it has "no Closing tag" Ex:<input type="text>" -->
+<!--Labels: Match a label element to a form control using the "For" attribute. It must match the "Id" attribute on an inpout.Ex:<label for="username">enter username</label>
+<input type="text" id ="username">    -->
